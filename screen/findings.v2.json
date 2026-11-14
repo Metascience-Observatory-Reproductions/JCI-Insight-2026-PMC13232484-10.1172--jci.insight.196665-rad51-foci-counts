@@ -1,0 +1,742 @@
+{
+  "schema_version": "2.0",
+  "paper_id": "10.1172--jci.insight.196665",
+  "run_id": "r_rng_0777bbebfc3b7908",
+  "paper_metadata": {
+    "authors": "Galina Gritsina, Sandip Kumar Rath, Hongshun Shi, Qi Chu, Wanqing Xie, Que Thanh Thanh Nguyen, Sambhavi Senthil, Thomas J. Myers, Mehmet A. Bilen, Sarah E. Fenton, Maha Hussain, David S. Yu, Jonathan C Zhao, Jindan Yu",
+    "journal": "JCI Insight",
+    "year": 2026,
+    "doi": "10.1172/jci.insight.196665",
+    "journal_normalized": "JCI Insight",
+    "authors_list": [
+      {
+        "given": "Galina",
+        "family": "Gritsina",
+        "full": "Galina Gritsina"
+      },
+      {
+        "given": "Sandip Kumar",
+        "family": "Rath",
+        "full": "Sandip Kumar Rath"
+      },
+      {
+        "given": "Hongshun",
+        "family": "Shi",
+        "full": "Hongshun Shi"
+      },
+      {
+        "given": "Qi",
+        "family": "Chu",
+        "full": "Qi Chu"
+      },
+      {
+        "given": "Wanqing",
+        "family": "Xie",
+        "full": "Wanqing Xie"
+      },
+      {
+        "given": "Que Thanh Thanh",
+        "family": "Nguyen",
+        "full": "Que Thanh Thanh Nguyen"
+      },
+      {
+        "given": "Sambhavi",
+        "family": "Senthil",
+        "full": "Sambhavi Senthil"
+      },
+      {
+        "given": "Thomas J.",
+        "family": "Myers",
+        "full": "Thomas J. Myers"
+      },
+      {
+        "given": "Mehmet A.",
+        "family": "Bilen",
+        "full": "Mehmet A. Bilen"
+      },
+      {
+        "given": "Sarah E.",
+        "family": "Fenton",
+        "full": "Sarah E. Fenton"
+      },
+      {
+        "given": "Maha",
+        "family": "Hussain",
+        "full": "Maha Hussain"
+      },
+      {
+        "given": "David S.",
+        "family": "Yu",
+        "full": "David S. Yu"
+      },
+      {
+        "given": "Jonathan C",
+        "family": "Zhao",
+        "full": "Jonathan C Zhao"
+      },
+      {
+        "given": "Jindan",
+        "family": "Yu",
+        "full": "Jindan Yu"
+      }
+    ],
+    "metadata_status": "offline"
+  },
+  "findings": [
+    {
+      "slug": "rng_s_jciinsight_11_196665_s29_figure_5g_numpy_pcg64_1",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "jciinsight-11-196665-s297.xlsx sheet Figure 5G, column 'RAD51 loci in C4-2B cells ': 144…",
+      "description": "jciinsight-11-196665-s297.xlsx sheet Figure 5G, column 'RAD51 loci in C4-2B cells ': 144 values in 1 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a NumPy generator emits after np.random.default_rng(1) (largest residual 1.2e-01 of the value range; a chance match this close is expected about 10^-38 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "jciinsight-11-196665-s297.xlsx sheet Figure 5G, column 'RAD51 loci in C4-2B cells ', cells A3:A152",
+      "outcome": "problem",
+      "provisional_severity": 3,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "jciinsight-11-196665-s297.xlsx",
+        "page": null,
+        "generator": "numpy_pcg64:normal",
+        "seed": 1,
+        "stream_position": 0,
+        "n_values": 144,
+        "n_blocks": 1,
+        "match_kind": "ordered",
+        "tier": 1,
+        "excess_bits": 126.2,
+        "log10_chance": -38.0,
+        "sheet": "Figure 5G",
+        "column": "RAD51 loci in C4-2B cells ",
+        "cells": [
+          "A3:A152"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          3.0,
+          4.0,
+          3.0,
+          0.0,
+          4.0,
+          3.0,
+          2.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0,
+          1.0,
+          2.0,
+          2.0,
+          3.0,
+          3.0,
+          2.0,
+          1.0,
+          2.0
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          3.09646,
+          3.880674,
+          3.071507,
+          0.380339,
+          4.018623,
+          3.262501,
+          1.642576,
+          3.484476,
+          3.127741,
+          3.011699,
+          2.57397,
+          3.427798,
+          1.31392,
+          2.258772,
+          1.732909,
+          3.513682,
+          2.592586,
+          2.045357,
+          1.239039,
+          2.103452
+        ],
+        "blocks": [
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "numpy_pcg64:normal",
+            "seed": 1,
+            "offset": 0,
+            "n": 144,
+            "obs_start": 0,
+            "obs_end": 150,
+            "axis": "column",
+            "family": "RAD51 loci in C4-2B cells ",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 0.11695896136707624,
+            "excess_bits": 126.1808221184135,
+            "log10_chance": -37.9842123351836,
+            "loc": null,
+            "scale": null,
+            "a": 2.527147932236264,
+            "b": 1.647390639379826,
+            "max_abs_resid": 0.5847948068353812,
+            "tolerance": 0.5000000005,
+            "kit_block": "F1B1",
+            "clipped_indices": [
+              24,
+              30,
+              33,
+              95,
+              122,
+              124
+            ],
+            "replay_params": {
+              "a": 2.5,
+              "b": 1.66,
+              "decimals": 2,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 1,
+              "misses_printed_precision_by_steps": null
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- numpy_pcg64, seed 1: 1 matched block(s) ----\nimport numpy as np\nrng = np.random.default_rng(1)\n# stream position 0: sheet Figure 5G RAD51 loci in C4-2B cells  axis column [family] obs[0:150] (source coordinate units; tier 1, n=144, max|resid|=5.85e-01)\nrng.normal(2.52715, 1.64739, 144)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F1B1"
+          ],
+          "all_reproduced": false,
+          "python": "523 of 530 claimed values reproduced (7 more within one unit of the last printed digit).",
+          "r": null,
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/jciinsight-11-196665-s297.xlsx",
+          "cells": [
+            "A3:A152"
+          ],
+          "label": "RAD51 loci in C4-2B cells ",
+          "approximate": false,
+          "sheet": "Figure 5G"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen 'jciinsight-11-196665-s297.xlsx' (rngdetect 0.1.0, code 3f0d7aa1d74ca016). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/jciinsight-11-196665-s297.xlsx, sheet 'Figure 5G').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_a194d2833dd48a80",
+      "finding_id_hasher": "1",
+      "severity": 3
+    },
+    {
+      "slug": "rng_s_jciinsight_11_196665_s29_figure_5g_numpy_pcg64_2",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "jciinsight-11-196665-s297.xlsx sheet Figure 5G, column 'VIC1911': 142 values reproduce Nu…",
+      "description": "jciinsight-11-196665-s297.xlsx sheet Figure 5G, column 'VIC1911': 142 values in 1 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a NumPy generator emits after np.random.default_rng(2) (largest residual 1.3e-01 of the value range; a chance match this close is expected about 10^-42 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "jciinsight-11-196665-s297.xlsx sheet Figure 5G, column 'VIC1911', cells B3:B152",
+      "outcome": "problem",
+      "provisional_severity": 3,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "jciinsight-11-196665-s297.xlsx",
+        "page": null,
+        "generator": "numpy_pcg64:normal",
+        "seed": 2,
+        "stream_position": 0,
+        "n_values": 142,
+        "n_blocks": 1,
+        "match_kind": "ordered",
+        "tier": 1,
+        "excess_bits": 140.8,
+        "log10_chance": -42.4,
+        "sheet": "Figure 5G",
+        "column": "VIC1911",
+        "cells": [
+          "B3:B152"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          3.0,
+          2.0,
+          2.0,
+          0.0,
+          5.0,
+          4.0,
+          2.0,
+          4.0,
+          3.0,
+          2.0,
+          4.0,
+          2.0,
+          2.0,
+          1.0,
+          3.0,
+          2.0,
+          3.0,
+          1.0,
+          3.0,
+          1.0
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          2.790763,
+          1.654364,
+          1.829477,
+          -1.408891,
+          5.362189,
+          4.31561,
+          1.969396,
+          3.724327,
+          2.937893,
+          1.604753,
+          4.049634,
+          1.99313,
+          1.963966,
+          1.224267,
+          3.215282,
+          2.330566,
+          3.359496,
+          1.519559,
+          2.691419,
+          1.064412
+        ],
+        "blocks": [
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "numpy_pcg64:normal",
+            "seed": 2,
+            "offset": 0,
+            "n": 142,
+            "obs_start": 0,
+            "obs_end": 150,
+            "axis": "column",
+            "family": "VIC1911",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 0.13072576076700643,
+            "excess_bits": 140.80563364363255,
+            "log10_chance": -42.38671928520683,
+            "loc": null,
+            "scale": null,
+            "a": 2.488937074480249,
+            "b": 1.5965103959567628,
+            "max_abs_resid": 0.6536288038350322,
+            "tolerance": 0.5000000005,
+            "kit_block": "F2B1",
+            "clipped_indices": [
+              3,
+              26,
+              56,
+              67,
+              105,
+              136
+            ],
+            "replay_params": {
+              "a": 2.5089826186530004,
+              "b": 1.6136708015813088,
+              "decimals": null,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 2,
+              "misses_printed_precision_by_steps": 1.0583695662097268
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- numpy_pcg64, seed 2: 1 matched block(s) ----\nimport numpy as np\nrng = np.random.default_rng(2)\n# stream position 0: sheet Figure 5G VIC1911 axis column [family] obs[0:150] (source coordinate units; tier 1, n=142, max|resid|=6.54e-01)\nrng.normal(2.48894, 1.59651, 142)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F2B1"
+          ],
+          "all_reproduced": false,
+          "python": "523 of 530 claimed values reproduced (7 more within one unit of the last printed digit).",
+          "r": null,
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/jciinsight-11-196665-s297.xlsx",
+          "cells": [
+            "B3:B152"
+          ],
+          "label": "VIC1911",
+          "approximate": false,
+          "sheet": "Figure 5G"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen 'jciinsight-11-196665-s297.xlsx' (rngdetect 0.1.0, code 3f0d7aa1d74ca016). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/jciinsight-11-196665-s297.xlsx, sheet 'Figure 5G').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_ef6334006c8e6880",
+      "finding_id_hasher": "1",
+      "severity": 3
+    },
+    {
+      "slug": "rng_s_jciinsight_11_196665_s29_figure_5g_numpy_pcg64_3",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "jciinsight-11-196665-s297.xlsx sheet Figure 5G, column 'Olaparib': 131 values reproduce N…",
+      "description": "jciinsight-11-196665-s297.xlsx sheet Figure 5G, column 'Olaparib': 131 values in 1 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a NumPy generator emits after np.random.default_rng(3) (largest residual 4.3e-02 of the value range; a chance match this close is expected about 10^-95 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "jciinsight-11-196665-s297.xlsx sheet Figure 5G, column 'Olaparib', cells C4:C152",
+      "outcome": "problem",
+      "provisional_severity": 3,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "jciinsight-11-196665-s297.xlsx",
+        "page": null,
+        "generator": "numpy_pcg64:normal",
+        "seed": 3,
+        "stream_position": 1,
+        "n_values": 131,
+        "n_blocks": 1,
+        "match_kind": "ordered",
+        "tier": 1,
+        "excess_bits": 316.4,
+        "log10_chance": -95.3,
+        "sheet": "Figure 5G",
+        "column": "Olaparib",
+        "cells": [
+          "C4:C152"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          0.0,
+          10.0,
+          5.0,
+          5.0,
+          6.0,
+          0.0,
+          6.0,
+          3.0,
+          15.0,
+          9.0,
+          6.0,
+          6.0,
+          4.0,
+          2.0,
+          6.0,
+          10.0,
+          6.0,
+          12.0,
+          7.0,
+          8.0
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          -5.202254,
+          9.567256,
+          4.670837,
+          5.242594,
+          6.419938,
+          -2.541748,
+          6.338808,
+          3.193553,
+          23.994749,
+          8.612117,
+          5.739346,
+          6.093681,
+          4.172802,
+          2.250209,
+          5.54977,
+          9.884356,
+          6.305923,
+          12.247533,
+          6.498386,
+          7.611212
+        ],
+        "blocks": [
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "numpy_pcg64:normal",
+            "seed": 3,
+            "offset": 1,
+            "n": 131,
+            "obs_start": 1,
+            "obs_end": 150,
+            "axis": "column",
+            "family": "Olaparib",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 0.0432554156568162,
+            "excess_bits": 316.4267519211848,
+            "log10_chance": -95.25394375880191,
+            "loc": null,
+            "scale": null,
+            "a": 7.490724187815597,
+            "b": 4.966604595776617,
+            "max_abs_resid": 0.6488312348522429,
+            "tolerance": 0.5000000005,
+            "kit_block": "F3B1",
+            "clipped_indices": [
+              1,
+              6,
+              9,
+              26,
+              36,
+              39,
+              57,
+              64,
+              68,
+              79,
+              80,
+              95,
+              109,
+              112,
+              116,
+              124,
+              128,
+              142
+            ],
+            "replay_params": {
+              "a": 8.0,
+              "b": 5.0,
+              "decimals": 0,
+              "form": "a + b * draw",
+              "printed_as": "floor",
+              "clipped_at_bound": 18,
+              "misses_printed_precision_by_steps": null
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- numpy_pcg64, seed 3: 1 matched block(s) ----\nimport numpy as np\nrng = np.random.default_rng(3)\n# stream position 1: sheet Figure 5G Olaparib axis column [family] obs[1:150] (source coordinate units; tier 1, n=131, max|resid|=6.49e-01)\nrng.normal(7.49072, 4.9666, 131)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F3B1"
+          ],
+          "all_reproduced": false,
+          "python": "523 of 530 claimed values reproduced (7 more within one unit of the last printed digit).",
+          "r": null,
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/jciinsight-11-196665-s297.xlsx",
+          "cells": [
+            "C4:C152"
+          ],
+          "label": "Olaparib",
+          "approximate": false,
+          "sheet": "Figure 5G"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen 'jciinsight-11-196665-s297.xlsx' (rngdetect 0.1.0, code 3f0d7aa1d74ca016). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/jciinsight-11-196665-s297.xlsx, sheet 'Figure 5G').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_a92f85cee26ea825",
+      "finding_id_hasher": "1",
+      "severity": 3
+    },
+    {
+      "slug": "rng_s_jciinsight_11_196665_s29_figure_5g_numpy_pcg64_4",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "jciinsight-11-196665-s297.xlsx sheet Figure 5G, column 'Olaparib+VIC1911': 136 values rep…",
+      "description": "jciinsight-11-196665-s297.xlsx sheet Figure 5G, column 'Olaparib+VIC1911': 136 values in 1 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a NumPy generator emits after np.random.default_rng(4) (largest residual 9.7e-02 of the value range; a chance match this close is expected about 10^-60 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "jciinsight-11-196665-s297.xlsx sheet Figure 5G, column 'Olaparib+VIC1911', cells D3:D152",
+      "outcome": "problem",
+      "provisional_severity": 3,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "jciinsight-11-196665-s297.xlsx",
+        "page": null,
+        "generator": "numpy_pcg64:normal",
+        "seed": 4,
+        "stream_position": 0,
+        "n_values": 136,
+        "n_blocks": 1,
+        "match_kind": "ordered",
+        "tier": 1,
+        "excess_bits": 199.4,
+        "log10_chance": -60.0,
+        "sheet": "Figure 5G",
+        "column": "Olaparib+VIC1911",
+        "cells": [
+          "D3:D152"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          2.0,
+          3.0,
+          7.0,
+          5.0,
+          0.0,
+          3.0,
+          2.0,
+          4.0,
+          0.0,
+          4.0,
+          4.0,
+          7.0,
+          4.0,
+          5.0,
+          0.0,
+          7.0,
+          0.0,
+          6.0,
+          3.0,
+          1.0
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          1.983108,
+          3.061509,
+          7.217211,
+          4.946418,
+          -0.253846,
+          3.444687,
+          2.04714,
+          3.792422,
+          -0.178778,
+          4.002961,
+          3.988515,
+          7.01807,
+          4.172208,
+          4.610513,
+          0.081334,
+          8.548627,
+          -0.87377,
+          5.947015,
+          2.710717,
+          1.465792
+        ],
+        "blocks": [
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "numpy_pcg64:normal",
+            "seed": 4,
+            "offset": 0,
+            "n": 136,
+            "obs_start": 0,
+            "obs_end": 150,
+            "axis": "column",
+            "family": "Olaparib+VIC1911",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 0.09703970517332117,
+            "excess_bits": 199.36596897361906,
+            "log10_chance": -60.01513677567396,
+            "loc": null,
+            "scale": null,
+            "a": 3.4564483126041647,
+            "b": 2.260448816148411,
+            "max_abs_resid": 0.6792779362132482,
+            "tolerance": 0.5000000005,
+            "kit_block": "F4B1",
+            "clipped_indices": [
+              15,
+              16,
+              29,
+              70,
+              79,
+              83,
+              123,
+              124,
+              137
+            ],
+            "replay_params": {
+              "a": 3.4566522858706428,
+              "b": 2.3313508294034,
+              "decimals": null,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 2,
+              "misses_printed_precision_by_steps": 1.0371633414745403
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- numpy_pcg64, seed 4: 1 matched block(s) ----\nimport numpy as np\nrng = np.random.default_rng(4)\n# stream position 0: sheet Figure 5G Olaparib+VIC1911 axis column [family] obs[0:150] (source coordinate units; tier 1, n=136, max|resid|=6.79e-01)\nrng.normal(3.45645, 2.26045, 136)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F4B1"
+          ],
+          "all_reproduced": false,
+          "python": "523 of 530 claimed values reproduced (7 more within one unit of the last printed digit).",
+          "r": null,
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/jciinsight-11-196665-s297.xlsx",
+          "cells": [
+            "D3:D152"
+          ],
+          "label": "Olaparib+VIC1911",
+          "approximate": false,
+          "sheet": "Figure 5G"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen 'jciinsight-11-196665-s297.xlsx' (rngdetect 0.1.0, code 3f0d7aa1d74ca016). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/jciinsight-11-196665-s297.xlsx, sheet 'Figure 5G').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_53c4a5f28aad35d0",
+      "finding_id_hasher": "1",
+      "severity": 3
+    }
+  ],
+  "channels": {
+    "rng_track": {
+      "state": "ran",
+      "detail": "rngdetect 0.1.0 screened the article XML and 1 supplementary spreadsheet(s). 10.1172--jci.insight.196665.xml: 0 table(s) with cells, 0 numeric column(s)/row(s) of 8 or more values searched; jciinsight-11-196665-s297.xlsx: 180 numeric column(s)/row(s) searched"
+    }
+  },
+  "adjudication": {
+    "ran": false
+  },
+  "provenance": {
+    "pipeline_version": "rngdetect 0.1.0 (code 3f0d7aa1d74ca016)",
+    "analysed_at": "2026-11-13T21:59:39+00:00",
+    "analysed_at_source": "recorded",
+    "backend": "rngdetect"
+  },
+  "paper_title": "AURKA inhibitor VIC-1911 induces mitotic defects and functional BRCAness, sensitizing prostate cancer to PARP inhibition"
+}
