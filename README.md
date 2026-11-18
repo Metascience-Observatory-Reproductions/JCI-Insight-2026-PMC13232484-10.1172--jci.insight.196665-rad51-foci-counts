@@ -105,7 +105,7 @@ Run `python replay.py`; it prints:
 - **8 cells in 'Figure 5G'.** VIC1911 rows 91 and 120, and Olaparib+VIC1911 rows 38, 43, 51, 72, 78 and 100 are published as 0, where the recipe gives 4, 5, 6, 5, 7, 1, 6 and 6. All eight are zeros; nothing in the spreadsheet explains them. Possible explanations include a further step applied to those two columns, edits after generation, or a recipe that differs slightly from the one found here. None of these was tested.
 - **How the parameters and bounds arose.** Why the counts are held at 0 and at 5, 5, 15 and 7 is not explained.
 - **Sheet 'Figure S5D'** (PC3 cells): not reproduced by these recipes or seeds (observation 6). `rngdetect screen` on the four columns (CPU, non-deep) found no match (`screen/figure_S5D/screen_plain_cpu.json`); the deep screen hit its 600 s limit with no hits and is incomplete (`screen/figure_S5D/screen_deep_cpu_timed_out.json`). Absence of a hit is not proof that no generator was used.
-- **Other sheets.** The original screen tested 180 sequences across the workbook and filed only the four columns above (`screen/run_meta.json`, `screen/findings.v2.json`). Other sheets (cell viability, tumour volumes, band intensities, DR-GFP percentages) were not matched by it; I did not test them further.
+- **Other sheets.** The original screen tested 180 sequences across the workbook and filed only the four columns above (the screen's run record, `screen/findings.v2.json`). Other sheets (cell viability, tumour volumes, band intensities, DR-GFP percentages) were not matched by it; I did not test them further.
 - **How the values entered the paper** is not established.
 
 ## Open checks
