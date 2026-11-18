@@ -195,3 +195,7 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding support). "This work is the result of NIH funding, in whole or in part, and is subject to the NIH Public Access Policy. Through acceptance of this federal funding, the NIH has been given a right to make the work publicly available in PubMed Central. NIH/NCI 5 T32 CA260293-02 (to GG). Department of Defense PC220607 (to JY). Prostate Cancer Foundation Challenge Award 2017CHAL2008 (to JY). NIH/NCI R01CA178999, R01CA254403, R01CA301614, and U54CA274513 (to DSY). Department of Defense BC220744 (to DSY). Department of Defense LC240534 (to SKR)."
+
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
